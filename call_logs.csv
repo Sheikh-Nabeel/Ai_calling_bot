@@ -1,0 +1,79 @@
++16025262142,initiated,2025-09-29 17:51:14.511484
++16025262142,initiated,2025-09-29 17:53:52.478539
++16025262142,initiated,2025-09-29 17:59:50.291347
++16025262142,initiated,2025-09-29 18:11:43.579246
++16025262142,initiated,2025-10-05T17:17:38.237531,script_2a1594c47c342970739e8ca3474c3fa2981407ca.wav
++16025262142,initiated,2025-10-06T11:04:19.490300,script_2a1594c47c342970739e8ca3474c3fa2981407ca.wav
++923105626647,initiated,2025-10-08T13:11:23.326615,script_2a1594c47c342970739e8ca3474c3fa2981407ca.wav
++923251657957,initiated_interactive,2025-10-17T17:08:32.811981,-
++923424135878,initiated_interactive,2025-10-17T17:08:43.483723,-
++923424135878,initiated_interactive,2025-10-17T17:11:26.599656,-
++923424135878,initiated_interactive,2025-10-17T17:13:17.721194,-
+2025-10-17T17:14:40.297975,+923105626647,Hello,Hey there! I’m looking for the store owner or buyer. Is that you?,script_ddc63d943f6e4ed8f8443c0f41cc865bc5a316db.wav,Turns: 2
++923424135878,initiated_interactive,2025-10-17T17:18:06.080668,-
+2025-10-17T17:19:04.162601,+923105626647,I am honored.,Thanks! I appreciate that. I'm just excited to chat with you today. How’s your store doing?,script_eb6c534e2e378549d4e36fd6f7faa63d867c68d5.wav,Turns: 2
++923424135878,initiated_interactive,2025-10-17T17:23:43.892498,-
++923424135878,initiated_interactive,2025-10-17T17:31:56.140287,-
+2025-10-17T17:32:55.580510,+923105626647,I am the onlooker.,Got it! Just let me know if you have any questions or if there's anything you'd like to discuss. I'm here to help!,twilio_voice,Turns: 2
++923424135878,initiated_interactive,2025-10-17T17:37:04.567846,-
+2025-10-17T17:37:45.085562,+923105626647,I am the owner.,Awesome! I’m glad I reached you. My name’s [Your Name], and I’ve got something exciting for your shop. We just invented a new GUMMY DETOX that’s flying off the shelves. Instead of those bad-tasting liquids,,twilio_voice,Turns: 2
+2025-10-17T17:41:47.061716,+923105626647,Can you tell me more details about that?,Absolutely! Our GUMMY DETOX lets customers just chew a couple gummies with some water, and they’re done! It’s convenient, tastes great, and is outselling liquid detox by a huge margin. How does that sound?,twilio_voice,Turns: 4
++923424135878,initiated_interactive,2025-10-17T17:45:57.253240,-
+2025-10-17T17:46:59.587296,+923105626647,Transcription(text='I am Leonrad.', logprobs=None, usage=UsageDuration(seconds=19.0, type='duration')),I didn't quite catch that, could you repeat?,twilio_voice,Turns: 2
++923424135878,initiated_interactive,2025-10-17T17:55:29.713749,-
+2025-10-17T17:55:58.856189,+923105626647,You,I didn't quite catch that, could you repeat?,twilio_voice,Turns: 2
+2025-10-17T17:56:12.434722,+923105626647,I didn't catch that,No worries! I’m just trying to reach the store owner or buyer. Is that you?,twilio_voice,Turns: 4
+2025-10-17T17:56:27.277948,+923105626647,I didn't catch that,I didn't quite catch that, could you repeat?,twilio_voice,Turns: 6
++923424135878,initiated_interactive,2025-10-17T17:56:30.547860,-
+2025-10-17T17:57:02.153599,+923105626647,Thank you for watching.,I didn't quite catch that, could you repeat?,twilio_voice,Turns: 2
++923424135878,initiated_interactive,2025-10-17T17:59:55.110056,-
+2025-10-17T18:00:38.134573,+923105626647,yes,Great! I'm calling about a new product opportunity for your store.,twilio_voice,Turns: 2
+2025-10-17T18:01:02.774653,+923105626647,yes,Great! I'm calling about a new product opportunity for your store.,twilio_voice,Turns: 4
+2025-10-17T18:01:19.445619,+923105626647,yes,Awesome! My name's [Your Name] with Tictox. We’ve invented a new GUMMY DETOX that’s flying off the shelves. Instead,twilio_voice,Turns: 6
++923424135878,initiated_interactive,2025-10-17T18:04:27.848201,-
+2025-10-17T18:04:57.592981,+923105626647,and the honors.,Hey there! I’m looking for the store owner or buyer. Is that you?,twilio_voice,Turns: 2
+2025-10-17T18:05:30.898163,+923105626647,Yes.,Awesome! My name's [Your Name]. Don’t worry, it’s not a normal sales call (laugh). I’m with tictox, and,twilio_voice,Turns: 4
+2025-10-17T18:06:00.534241,+923105626647,yes,Great! I’m excited to share that we’ve invented a new GUMMY DETOX. Instead of those nasty liquid detoxes, customers can just chew,twilio_voice,Turns: 6
+2025-10-17T18:06:44.231802,+923105626647,Can you tell me more about that?,Great! I'm calling about a new product opportunity for your store.,twilio_voice,Turns: 8
++923424135878,initiated_interactive,2025-10-17T18:13:24.752605,-
+2025-10-17T18:14:27.055711,+923105626647,Yes.,My name is _____, don’t worry it’s not a normal sales call (laugh), my company TicTox invented a new GUMMY DETOX. So instead of drinking bad tasting liquids, now customers can just chew a couple gummies with a little,twilio_voice,Turns: 2
++923424135878,initiated_interactive,2025-10-17T18:17:40.204795,-
+2025-10-17T18:18:09.891127,+923105626647,Thank you.,My name is _____, don’t worry it’s not a normal sales call (laugh), my company TicTox invented a,twilio_voice,Turns: 2
++923424135878,initiated_interactive,2025-10-17T18:18:17.811187,-
+2025-10-17T18:18:41.696018,+923105626647,Thank you.,GUMMY DETOX that are outselling the detox liquids 10 to 1. Instead of drinking bad tasting liquids, now,twilio_voice,Turns: 4
++923424135878,initiated_interactive,2025-10-17T18:22:02.553645,-
++923424135878,initiated_interactive,2025-10-17T18:22:27.445801,-
+2025-10-17T18:23:05.267892,+923105626647,Yes.,My name is _____, don’t worry it’s not a normal sales call (laugh), my company TicTox invented a new GUMMY DETOX. So instead of drinking bad tasting liquids now customers,twilio_voice,Turns: 2
+2025-10-17T18:23:46.929856,+923105626647,Can you tell me more about that?,Here’s what I’d like to do, I’ll get you a real small order. I mean like a week supply. And when you sell out the first week and are doubling your detox revenue don,twilio_voice,Turns: 4
+2025-10-17T18:24:27.266545,+923105626647,Can you tell me more about that product so I can decide?,What’s a small order? Just take a half a case of 6 and I will give you 6 free. The total you pay is 60 bucks and you will make $240! How,twilio_voice,Turns: 6
++923424135878,initiated_interactive,2025-10-17T18:28:57.882672,-
+2025-10-17T18:29:37.937303,+923105626647,yes,My name is _____, don’t worry it’s not a normal sales call (laugh), my company TicTox invented a new GUMMY DETOX. So instead of drinking bad tasting liquids, now,twilio_voice,Turns: 2
++923424135878,initiated_interactive,2025-10-17T18:34:22.906076,-
+2025-10-17T18:34:52.984461,+923105626647,you,Hello, I’m looking for the store owner or buyer is that you?,twilio_voice,Turns: 2
++923424135878,initiated_interactive,2025-10-17T18:34:58.303530,-
+2025-10-17T18:35:04.642533,+923105626647,you,Hello, I’m looking for the store owner or buyer is that you?,twilio_voice,Turns: 4
+2025-10-17T18:35:14.673282,+923105626647,you,Hello, I’m looking for the store owner or buyer is that you?,twilio_voice,Turns: 6
+2025-10-17T18:35:25.233908,+923105626647,you,Hello, I’m looking for the store owner or buyer is that you?,twilio_voice,Turns: 8
+2025-10-17T18:35:35.350827,+923105626647,Yes.,My name is _____, don’t worry it’s not a normal sales call (laugh), my company TicTox invented a new GUMMY DETOX. So instead of drinking bad tasting liquids, now,twilio_voice,Turns: 2
+2025-10-17T18:36:16.491558,+923105626647,Can you tell me more about that?,Here’s what I’d like to do, I’ll get you a real small order. I mean like a few day supply. And when you sell out, don’t forget to thank me. Fair,twilio_voice,Turns: 4
+2025-10-17T18:36:52.595112,+923105626647,Hmm, I guess.,What’s a small order? Just take a half a case of 6 and I will give you 6 free. The total you pay is 60 bucks and you will make $240! How,twilio_voice,Turns: 6
++923424135878,initiated_interactive,2025-10-17T18:40:30.892756,-
++923424135878,initiated_interactive,2025-10-17T18:40:57.573680,-
+2025-10-17T18:41:01.758334,+923105626647,you,Great! I'm calling about a new product opportunity for your store.,twilio_voice,Turns: 2
+2025-10-17T18:41:34.190803,+923105626647,Yes.,My name is _____, don’t worry it’s not a normal sales call (laugh), my company TicTox invented a new GUMMY DETOX. So instead of drinking bad tasting liquids now customers,twilio_voice,Turns: 2
++923424135878,initiated_interactive,2025-10-17T18:47:32.297029,-
+2025-10-17T18:47:55.520563,+923105626647,See ya.,Before I let you go, can I ask you a question? If I can make you an extra $1000 a month off your detox, would you be happy?!,twilio_voice,Turns: 2
+2025-10-17T18:48:32.646119,+923105626647,yes,Here’s what I’d like to do, I’ll get you a real small order. I mean like a few day supply. And when you sell out, don’t forget to thank me. Fair,twilio_voice,Turns: 4
+2025-10-17T18:49:12.912152,+923105626647,First, you don't have to tell me about the product.,What’s a small order? Just take a half a case of 6 and I will give you 6 free. The total you pay is 60 bucks and you will make $240! How,twilio_voice,Turns: 6
++923424135878,initiated_interactive,2025-10-17T18:54:03.385973,-
++923424135878,initiated_interactive,2025-10-17T18:54:20.286612,-
++923424135878,initiated_interactive,2025-10-17T18:56:15.755803,-
+2025-10-17T18:57:15.324418,+923105626647,yes yes,My name is _____, don’t worry it’s not a normal sales call (laugh), my company TicTox invented a new GUMMY DETOX. So instead of drinking bad tasting liquids now customers,twilio_voice,Turns: 2
++923424135878,initiated_interactive,2025-10-17T19:03:58.147304,-
+2025-10-17T19:04:55.703509,+923105626647,yes,My name is _____, don’t worry it’s not a normal sales call (laugh), my company TicTox invented a,twilio_voice,Turns: 2
+2025-10-17T19:05:39.015560,+923105626647,yes,My name is _____, don’t worry it’s not a normal sales call (laugh), my company TicTox invented a,twilio_voice,Turns: 4
++923424135878,initiated_interactive,2025-10-17T19:09:59.721012,-
+2025-10-17T19:10:52.320512,+923105626647,Yeah.,Great! I'm calling about a new product opportunity for your store.,twilio_voice,Turns: 2
+2025-10-17T19:11:34.752952,+923105626647,And can you tell me about that?,Don't worry, it's not a normal sales call (laugh). My company TicTox invented a new GUMMY DETOX that,twilio_voice,Turns: 4
+2025-10-17T19:12:21.036055,+923105626647,what is that,It's a GUMMY DETOX that is outselling the detox liquids 10 to 1. Instead of drinking bad tasting liquids,twilio_voice,Turns: 6
+2025-10-17T19:12:55.413983,+923105626647,Oh, I see. Can I buy it?,Here's what I'd like to do. Just take a half a case of 6 and I will give you 6 free.,twilio_voice,Turns: 8
